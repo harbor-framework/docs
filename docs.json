@@ -1,0 +1,139 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "Harbor",
+  "theme": "aspen",
+  "colors": {
+    "primary": "#105864",
+    "light": "#1a7a8a",
+    "dark": "#0d4450"
+  },
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/harbor-framework/harbor"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/harbor-framework/harbor"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/tasks",
+              "concepts/agents",
+              "concepts/environments",
+              "concepts/trials-and-jobs",
+              "concepts/verifiers",
+              "concepts/metrics"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/running-evaluations",
+              "guides/cloud-execution",
+              "guides/creating-tasks",
+              "guides/custom-agents",
+              "guides/benchmark-adapters",
+              "guides/parallel-execution"
+            ]
+          },
+          {
+            "group": "Supported Integrations",
+            "pages": [
+              "integrations/agents",
+              "integrations/environments",
+              "integrations/benchmarks"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "CLI Reference",
+        "groups": [
+          {
+            "group": "Commands",
+            "pages": [
+              "cli/run",
+              "cli/jobs",
+              "cli/trials",
+              "cli/tasks",
+              "cli/datasets",
+              "cli/adapters",
+              "cli/traces",
+              "cli/sweeps",
+              "cli/cache",
+              "cli/view"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Core Classes",
+            "pages": [
+              "api/job",
+              "api/base-agent",
+              "api/base-environment",
+              "api/agent-context"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "api/job-config",
+              "api/task-config",
+              "api/trial-config"
+            ]
+          },
+          {
+            "group": "Results & Metrics",
+            "pages": [
+              "api/job-result",
+              "api/trial-result",
+              "api/metrics"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Examples",
+        "groups": [
+          {
+            "group": "Evaluation Examples",
+            "pages": [
+              "examples/terminal-bench",
+              "examples/swe-bench",
+              "examples/custom-benchmark"
+            ]
+          },
+          {
+            "group": "Advanced Usage",
+            "pages": [
+              "examples/rl-optimization",
+              "examples/parameter-sweeps",
+              "examples/custom-metrics"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
